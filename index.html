@@ -8,10 +8,54 @@
 </head>
 <body>
 
-    <div id="desktop">
-        <h1>NOVA DESKTOP OS</h1>
-        <p>Welcome to your desktop.</p>
-    </div>
+    <main id="desktop">
+
+        <div class="desktop-icons">
+            <div class="desktop-icon" onclick="openApp('computer')">
+                <span>💻</span>
+                <p>Computer</p>
+            </div>
+
+            <div class="desktop-icon" onclick="openApp('files')">
+                <span>📁</span>
+                <p>Files</p>
+            </div>
+
+            <div class="desktop-icon" onclick="openApp('settings')">
+                <span>⚙️</span>
+                <p>Settings</p>
+            </div>
+        </div>
+
+        <div class="welcome">
+            <h1>NOVA</h1>
+            <p>DESKTOP OPERATING SYSTEM</p>
+        </div>
+
+        <div id="app-window" class="app-window hidden">
+            <div class="window-header">
+                <span id="window-title">Application</span>
+                <button onclick="closeApp()">✕</button>
+            </div>
+            <div id="window-content"></div>
+        </div>
+
+        <nav class="taskbar">
+            <button class="start-button" onclick="toggleStart()">
+                ✦
+            </button>
+            <span class="taskbar-name">NOVA</span>
+            <div class="taskbar-clock" id="clock">00:00</div>
+        </nav>
+
+        <div id="start-menu" class="start-menu hidden">
+            <h2>NOVA MENU</h2>
+            <button onclick="openApp('computer')">💻 Computer</button>
+            <button onclick="openApp('files')">📁 Files</button>
+            <button onclick="openApp('settings')">⚙️ Settings</button>
+        </div>
+
+    </main>
 
     <script src="script.js"></script>
 </body>
