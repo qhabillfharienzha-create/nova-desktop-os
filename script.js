@@ -40,9 +40,22 @@ function openApp(app) {
     }
 }
 
-// CLOSE APPLICATION
+// CLOSE WINDOW
 function closeApp() {
     appWindow.classList.add("hidden");
+    appWindow.classList.remove("minimized", "maximized");
+}
+
+// MINIMIZE WINDOW
+function minimizeApp() {
+    appWindow.classList.add("minimized");
+    appWindow.classList.remove("maximized");
+}
+
+// MAXIMIZE WINDOW
+function maximizeApp() {
+    appWindow.classList.toggle("maximized");
+    appWindow.classList.remove("minimized");
 }
 
 // START MENU
