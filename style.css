@@ -199,3 +199,73 @@ body {
 .hidden {
     display: none;
 }
+
+/* ANDROID MOBILE OPTIMIZATION */
+
+@media (max-width: 600px) {
+
+    .desktop-icons {
+        top: 15px;
+        left: 10px;
+        gap: 15px;
+    }
+
+    .desktop-icon {
+        width: 75px;
+        min-height: 75px;
+        padding: 10px;
+    }
+
+    .desktop-icon span {
+        font-size: 30px;
+    }
+
+    .desktop-icon p {
+        font-size: 12px;
+    }
+
+    .welcome {
+        top: 42%;
+        padding: 15px;
+    }
+
+    .welcome h1 {
+        font-size: 48px;
+        letter-spacing: 7px;
+    }
+
+    .welcome p {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .taskbar {
+        width: 94%;
+        height: 58px;
+        bottom: 12px;
+        padding: 7px 12px;
+        gap: 12px;
+    }
+
+    .start-button {
+        width: 44px;
+        height: 44px;
+    }
+
+    .app-window {
+        width: 92%;
+        max-height: 70%;
+        overflow-y: auto;
+    }
+
+    .start-menu {
+        bottom: 82px;
+        left: 3%;
+        width: 94%;
+    }
+
+    .start-menu button {
+        min-height: 46px;
+        font-size: 15px;
+    }
+}
