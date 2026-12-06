@@ -34,8 +34,13 @@
 
         <div id="app-window" class="app-window hidden">
             <div class="window-header">
-                <span id="window-title">Application</span>
-                <button onclick="closeApp()">✕</button>
+             <span id="window-title">Application</span>
+
+        <div class="window-controls">
+               <button onclick="minimizeApp()">−</button>
+               <button onclick="maximizeApp()">□</button>
+               <button onclick="closeApp()">✕</button>
+      </div>
             </div>
             <div id="window-content"></div>
         </div>
